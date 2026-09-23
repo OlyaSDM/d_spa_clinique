@@ -544,39 +544,39 @@ type Section = {
 const sections: Section[] = [
 
 
-  {
-    id: "face",
-    title: "Face Massage",
-    items: [
-      {
-        name: "Face Lifting Massage",
-        duration: "45 min",
-        price: "$90",
-        bookingLink: "https://www.picktime.com/dspa-face",
-        includes: [
-          "A lifting facial massage designed to release facial tension, stimulate circulation, and enhance the skin's natural glow. The treatment leaves the face looking refreshed, relaxed, and naturally lifted.",
-        ],
-      },
-      {
-        name: "Sculpting Face Massage",
-        duration: "45 min",
-        price: "$95",
-        bookingLink: "https://www.picktime.com/dspa-face",
-        includes: [
-          "A sculpting facial massage focused on defining facial contours and releasing muscle tension. The treatment helps improve circulation and creates a more toned, refreshed, and balanced appearance.",
-        ],
-      },
-      {
-        name: "Lymphatic Face Drainage",
-        duration: "45 min",
-        price: "$100",
-        bookingLink: "https://www.picktime.com/dspa-face",
-        includes: [
-          "A gentle lymphatic facial massage designed to support circulation and reduce facial puffiness. The treatment promotes a fresh, balanced appearance while providing a deeply calming and relaxing experience.",
-        ],
-      },
-    ],
-  },
+  // {
+  //   id: "face",
+  //   title: "Face Massage",
+  //   items: [
+  //     {
+  //       name: "Face Lifting Massage",
+  //       duration: "45 min",
+  //       price: "$90",
+  //       bookingLink: "https://www.picktime.com/dspa-face",
+  //       includes: [
+  //         "A lifting facial massage designed to release facial tension, stimulate circulation, and enhance the skin's natural glow. The treatment leaves the face looking refreshed, relaxed, and naturally lifted.",
+  //       ],
+  //     },
+  //     {
+  //       name: "Sculpting Face Massage",
+  //       duration: "45 min",
+  //       price: "$95",
+  //       bookingLink: "https://www.picktime.com/dspa-face",
+  //       includes: [
+  //         "A sculpting facial massage focused on defining facial contours and releasing muscle tension. The treatment helps improve circulation and creates a more toned, refreshed, and balanced appearance.",
+  //       ],
+  //     },
+  //     {
+  //       name: "Lymphatic Face Drainage",
+  //       duration: "45 min",
+  //       price: "$100",
+  //       bookingLink: "https://www.picktime.com/dspa-face",
+  //       includes: [
+  //         "A gentle lymphatic facial massage designed to support circulation and reduce facial puffiness. The treatment promotes a fresh, balanced appearance while providing a deeply calming and relaxing experience.",
+  //       ],
+  //     },
+  //   ],
+  // },
 
   {
     id: "facial",

@@ -541,8 +541,7 @@ type Section = {
   items: Item[];
 };
 
-const squareBookingLink =
-  "https://app.squareup.com/appointments/book/9jgdwijs8xlh94/L3SQ5QJV067N3/start";
+
 
 const sections: Section[] = [
   // {

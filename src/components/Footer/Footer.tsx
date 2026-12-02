@@ -81,8 +81,10 @@ export default function Footer() {
   <div className="footer__credit">
     <span>Designed by Olya Safronova</span>
     <a
-      className="get"
-      href="mailto:olyasafronova2125@gmail.com"
+  className="get"
+  href="https://mail.google.com/mail/?view=cm&fs=1&to=olyasafronova2125@gmail.com"
+  target="_blank"
+  rel="noopener noreferrer"
     >
       Get in Touch
     </a>

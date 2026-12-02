@@ -161,7 +161,7 @@
 
 .get {
   text-decoration: none;
-  color: var(--text_gray);
+
 }
 /* MOBILE */
 
@@ -205,4 +205,35 @@
     gap: 8px;
     text-align: center;
   }
+
+
+@media (max-width: 900px) {
+  .footer__bottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+    font-size: 13px;
+  }
+
+  .footer__credit {
+    gap: 6px;
+    order: 1;
+  }
+
+  .footer__bottom > span:first-child {
+    order: 0;
+  }
+
+  .footer__bottom > span:last-child {
+    order: 2;
+    font-size: 11px;
+    opacity: 0.75;
+  }
+
+  .footer__credit .get {
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+}
+
 }

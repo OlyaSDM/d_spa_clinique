@@ -541,9 +541,10 @@ type Section = {
   items: Item[];
 };
 
+const squareBookingLink =
+  "https://app.squareup.com/appointments/book/9jgdwijs8xlh94/L3SQ5QJV067N3/start";
+
 const sections: Section[] = [
-
-
   // {
   //   id: "face",
   //   title: "Face Massage",
@@ -642,6 +643,24 @@ const sections: Section[] = [
           "A gentle facial designed for teens and first-time clients with light congestion or a few blackheads. The treatment includes cleansing, gentle exfoliation, targeted care, and soothing skincare for a fresh, balanced complexion.",
         ],
       },
+      {
+        name: "Combo 1: Massage 30 min + Facial 90 min",
+        duration: "2 hr",
+        price: "$240",
+        bookingLink: "https://book.squareup.com/appointments/9jgdwijs8xlh94/location/L3SQ5QJV067N3/services/J2ZZLKCYUPU2SSZVQ3G6JANG",
+        includes: [
+          "A relaxing combination of a 30-minute body massage and a customized 90-minute facial. The facial includes cleansing, exfoliation, customized skincare, and targeted techniques, while the massage helps release tension and promote deep relaxation.",
+        ],
+      },
+      {
+        name: "Combo 2: Massage 60 min + Facial 90 min",
+        duration: "2 hr 30 min",
+        price: "$300",
+        bookingLink: "https://book.squareup.com/appointments/9jgdwijs8xlh94/location/L3SQ5QJV067N3/services/NVVCQVDAG3GXIX5TT3756ZVU",
+        includes: [
+          "A relaxing combination of a 60-minute body massage and a customized 90-minute facial. The facial includes cleansing, exfoliation, customized skincare, and targeted techniques, while the longer massage helps release tension and promote deep relaxation.",
+        ],
+      },
     ],
   },
   {
@@ -653,7 +672,7 @@ const sections: Section[] = [
         duration: "1 hr",
         price: "$120",
         bookingLink:
-          "  https://app.squareup.com/appointments/book/9jgdwijs8xlh94/L3SQ5QJV067N3/start",
+          "https://app.squareup.com/appointments/book/9jgdwijs8xlh94/L3SQ5QJV067N3/start",
         includes: [
           "A customized full-body massage designed to release tension, improve circulation, and promote deep relaxation. The treatment is tailored to your individual needs and includes soothing massage techniques for a complete body relaxation experience.",
         ],
@@ -682,6 +701,57 @@ const sections: Section[] = [
           "https://book.squareup.com/appointments/9jgdwijs8xlh94/location/L3SQ5QJV067N3/services/M2AG3IDGK3KRSCKBCD6VVWVO",
         includes: [
           "A luxurious face and body wellness journey inspired by the peaceful rhythm of the Hawaiian islands, combining guided aromatherapy, a honey facial ritual with Celluma LED Light Therapy, flowing full-body massage, tropical pineapple exfoliation for the feet and back, warm towels, heated stones, and a soothing scalp massage.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "sugaring",
+    title: "Sugaring",
+    items: [
+      {
+        name: "Upper Lip (Sugaring)",
+        duration: "15 min",
+        price: "$15",
+        bookingLink: "https://book.squareup.com/appointments/9jgdwijs8xlh94/location/L3SQ5QJV067N3/services/JMO2JRP55DVBRY6J2LAXGVBK",
+        includes: [
+          "Gentle sugar paste hair removal for the upper lip area. Safe for sensitive skin.",
+        ],
+      },
+      {
+        name: "Full Face (Sugaring)",
+        duration: "30 min",
+        price: "$40",
+        bookingLink: "https://book.squareup.com/appointments/9jgdwijs8xlh94/location/L3SQ5QJV067N3/services/44NDT5OWDGWOIVUL27ZBNK43",
+        includes: [
+          "Includes upper lip, chin, cheeks, and sideburns using organic sugar paste.",
+        ],
+      },
+      {
+        name: "Underarms (Sugaring)",
+        duration: "20 min",
+        price: "$25",
+        bookingLink: "https://book.squareup.com/appointments/9jgdwijs8xlh94/location/L3SQ5QJV067N3/services/IUD5ZUJMLBFRDETZK3DAR72B",
+        includes: [
+          "Quick and clean underarm hair removal. Less painful than waxing.",
+        ],
+      },
+      {
+        name: "Bikini Line (Sugaring)",
+        duration: "25 min",
+        price: "$40",
+        bookingLink: "https://book.squareup.com/appointments/9jgdwijs8xlh94/location/L3SQ5QJV067N3/services/5GGSMWLP235MBKJTES5W7EXV",
+        includes: [
+          "Clean-up along the panty line for a neat and smooth look.",
+        ],
+      },
+      {
+        name: "Brazilian Bikini (Sugaring)",
+        duration: "45 min",
+        price: "$65",
+        bookingLink: "https://book.squareup.com/appointments/9jgdwijs8xlh94/location/L3SQ5QJV067N3/services/VHJWOEG2HLXADJZEBDMAOTER",
+        includes: [
+          "Full intimate hair removal (front to back) using a gentle, skin-friendly sugar technique.",
         ],
       },
     ],
@@ -721,7 +791,6 @@ export default function ServicesPage() {
 
   return (
     <section className="services-page">
-
       {/* =========================
           HERO
       ========================= */}
@@ -730,7 +799,6 @@ export default function ServicesPage() {
         <h1>Services</h1>
         <p>Choose your ritual. Restore your body & mind</p>
       </div>
-
 
       {/* =========================
           NAVIGATION
@@ -751,13 +819,11 @@ export default function ServicesPage() {
         </button>
       </div>
 
-
       {/* =========================
           SERVICES
       ========================= */}
 
       {sections.map((section) => {
-
         const categoryClass =
           section.id === "signature"
             ? " signature-category"
@@ -771,20 +837,16 @@ export default function ServicesPage() {
             id={section.id}
             className={`service-category reveal${categoryClass}`}
           >
-
             <h2 className="category-title">
               {section.title}
             </h2>
-
 
             {/* =========================
                 SERVICE CARDS
             ========================= */}
 
             <div className="cards-grid">
-
               {section.items.map((item, i) => (
-
                 <div
                   key={i}
                   className="service-card"
@@ -794,17 +856,14 @@ export default function ServicesPage() {
                     } as React.CSSProperties
                   }
                 >
-
                   <h3>
                     {item.name}
                   </h3>
-
 
                   <div className="meta">
                     <span>{item.duration}</span>
                     <span>{item.price}</span>
                   </div>
-
 
                   <ul className="includes-list">
                     {item.includes.map((point, index) => (
@@ -814,32 +873,26 @@ export default function ServicesPage() {
                     ))}
                   </ul>
 
-
                   {/* =========================
                       BOOK BUTTON
                   ========================= */}
 
-<div className="book-btn-wrapper">
-  <a
-    href={item.bookingLink}
-    target="_blank"
-    rel="noreferrer"
-    className="book-btn"
-  >
-    Book Now
-  </a>
-</div>
-
+                  <div className="book-btn-wrapper">
+                    <a
+                      href={item.bookingLink}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="book-btn"
+                    >
+                      Book Now
+                    </a>
+                  </div>
                 </div>
-
               ))}
-
             </div>
-
           </div>
         );
       })}
-
 
       {/* =========================
           GIFT CERTIFICATES
@@ -849,9 +902,7 @@ export default function ServicesPage() {
         id="gift"
         className="gift-section reveal"
       >
-
         <div className="gift-card">
-
           <h2>
             Gift Certificates
           </h2>
@@ -868,11 +919,8 @@ export default function ServicesPage() {
           >
             Buy Gift Card
           </a>
-
         </div>
-
       </div>
-
     </section>
   );
 }

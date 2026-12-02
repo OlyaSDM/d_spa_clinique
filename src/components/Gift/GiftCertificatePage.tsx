@@ -46,7 +46,7 @@ const observer = new IntersectionObserver(
 </a>        </div>
 
         <div className={`giftCard ${visible ? "show" : ""}`}>
-          <img src="images/gift.png" alt="Gift Certificate" />
+          <img src="images/gift.webp" alt="Gift Certificate" />
         </div>
 
       </div>

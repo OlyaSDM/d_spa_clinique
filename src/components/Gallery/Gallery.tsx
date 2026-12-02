@@ -6,46 +6,46 @@ const items = [
   {
     type: "ba",
     title: "Men's Facial",
-    before: "images/befor.jpg",
-    after: "images/after.jpg",
+    before: "images/befor.webp",
+    after: "images/after.webp",
   },
   {
     type: "image",
     title: "Facial",
-    src: "images/facial_b.jpg",
+    src: "images/facial_b.webp",
   },
       {
     type: "ba",
     title: "Celluma",
-    before: "images/celluma.jpg",
-    after: "images/celluma_1.jpg",
+    before: "images/celluma.webp",
+    after: "images/celluma_1.webp",
   },
   {
     type: "image",
     title: "Facial",
-    src: "images/facial_led.jpg",
+    src: "images/facial_led.webp",
   },
 
   {
     type: "image",
-    title: "Comprehensive Facial Cleansing",
-    src: "images/facial.jpg",
+    title: "Comprehensive Facial Treatment",
+    src: "images/facial.webp",
   },
     {
     type: "ba",
     title: "Skin Rejuvenation",
-    before: "images/befor2.jpg",
-    after: "images/after2.jpg",
+    before: "images/befor2.webp",
+    after: "images/after2.webp",
   },
   {
     type: "image",
     title: "Glow Treatment",
-    src: "images/glow.jpg",
+    src: "images/glow.webp",
   },
     {
     type: "image",
     title: "Body Cupping",
-    src: "images/body.jpg",
+    src: "images/body.webp",
   },
   
 ];

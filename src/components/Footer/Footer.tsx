@@ -74,10 +74,23 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="footer__bottom">
-        <span>© {new Date().getFullYear()} DSpaClinique</span>
-        <span>All rights reserved</span>
-      </div>
+
+<div className="footer__bottom">
+  <span>© {new Date().getFullYear()} DSpaClinique</span>
+
+  <div className="footer__credit">
+    <span>Designed by Olya Safronova</span>
+    <a
+      className="get"
+      href="mailto:olyasafronova2125@gmail.com"
+    >
+      Get in Touch
+    </a>
+  </div>
+
+  <span>All rights reserved</span>
+</div>
+
     </footer>
   );
 }

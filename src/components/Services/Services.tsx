@@ -12,17 +12,17 @@ const services: Service[] = [
   {
     title: "Body Treatments",
     desc: "Full body renewal & relaxation",
-    img: "/images/body.png",
+    img: "/images/body_s.webp",
   },
   {
     title: "Face Massages",
     desc: "Lifting rituals & deep release",
-    img: "/images/face_massage.png",
+    img: "/images/face_massage.webp",
   },
   {
     title: "Facial Treatments",
     desc: "Advanced skin hydration & glow",
-    img: "/images/facial.png",
+    img: "/images/facial_s.webp",
   },
 ];
 
